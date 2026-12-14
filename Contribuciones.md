@@ -18,3 +18,4 @@ Te dejo la lista y mi primera contribución.
 |Amin Espinoza|aminespinoza10|[Linkedin](https://www.linkedin.com/in/aminespinoza/)|
 
 awdawdawdawdawdasdasdawd
+aprendiendo
