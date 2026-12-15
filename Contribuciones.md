@@ -5,9 +5,9 @@
 
 Actualiza la información de este documento con un formato como el siguiente
 
-Nombre
-Tu nombre de usuario de Github
-Una sola red social (la que más utilices)
+Nombre Santiago Salvador Villordo
+Tu nombre de usuario de Github santiagovillordo
+Una sola red social (la que más utilices) instagram : @_santiagosalvador_ 
 
 Te dejo la lista y mi primera contribución.
 
@@ -16,3 +16,9 @@ Te dejo la lista y mi primera contribución.
 |Nombre|Usuario de Github|Red social más utilizada|
 |------|-----------------|------------------------|
 |Amin Espinoza|aminespinoza10|[Linkedin](https://www.linkedin.com/in/aminespinoza/)|
+
+awdawdawdawdawdasdasdawd
+aprendiendo
+
+
+cambios desde rama local developerS01
